@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Inventel")(type "KiCad")(uri "${KIPRJMOD}/lib/Inventel.kicad_sym")(options "")(descr "SuperMini symbol only, SnapEDA, copied into the project"))
+)

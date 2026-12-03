@@ -1,0 +1,19 @@
+{
+  "kind": "3dp",
+  "name": "Case top shell",
+  "source": "case_top.step",
+  "qty": 1,
+  "order": false,
+  "options": {
+    "process": "fdm",
+    "material": "pla",
+    "color": "black"
+  },
+  "features": {
+    "volume_cm3": 12.84,
+    "area_cm2": 150.9,
+    "size_x_mm": 84.3,
+    "size_y_mm": 56.3,
+    "size_z_mm": 13.0
+  }
+}

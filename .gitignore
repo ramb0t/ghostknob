@@ -1,0 +1,21 @@
+# KiCad local state
+.history/
+*.lck
+*-backups/
+fp-info-cache
+*.kicad_prl
+
+# Tool clutter
+_restore_backup_*/
+__pycache__/
+*.FCBak
+
+# Third-party symbol, footprint and 3D models (no licence to redistribute), and the
+# exports that embed them. Kept locally; regenerate the exports per mech/case_assembly.py.
+/hardware/lib/Inventel.kicad_sym
+/hardware/lib/ESP32-C3_SUPERMINI_SMD.pretty/
+/hardware/lib/3dmodels/
+/mech/msk12c02.step
+/mech/board.step
+/mech/case_assembly*.step
+/mech/case_assembly*.FCStd

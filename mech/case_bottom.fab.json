@@ -1,0 +1,19 @@
+{
+  "kind": "3dp",
+  "name": "Case bottom shell",
+  "source": "case_bottom.step",
+  "qty": 1,
+  "order": false,
+  "options": {
+    "process": "fdm",
+    "material": "pla",
+    "color": "black"
+  },
+  "features": {
+    "volume_cm3": 10.78,
+    "area_cm2": 129.8,
+    "size_x_mm": 84.3,
+    "size_y_mm": 56.3,
+    "size_z_mm": 9.8
+  }
+}
